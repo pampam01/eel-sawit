@@ -1,0 +1,5 @@
+streamlit==1.41.1
+ultralytics
+pillow
+numpy
+opencv-python

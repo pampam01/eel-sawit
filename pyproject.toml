@@ -1,0 +1,13 @@
+[project]
+name = "eel-sawit"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "numpy>=2.4.0",
+    "opencv-python>=4.11.0.86",
+    "pillow>=11.3.0",
+    "streamlit==1.41.1",
+    "ultralytics>=8.3.241",
+]
